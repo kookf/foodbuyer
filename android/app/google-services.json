@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "649627796550",
+    "project_id": "foodbuyer-d3d77",
+    "storage_bucket": "foodbuyer-d3d77.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649627796550:android:825591294180fe7c19f647",
+        "android_client_info": {
+          "package_name": "com.kk.foodbuyer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "649627796550-2g6gsdshehvlqbkpeundjqu49jmmcl15.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCr2ZWIFLaKU_uWVO4Wok7Nm0FclVIB64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "649627796550-2g6gsdshehvlqbkpeundjqu49jmmcl15.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
